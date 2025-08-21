@@ -1,0 +1,207 @@
+.onlinePaymentWithCustomAmount {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.amountEntryContainer {
+  background: white;
+  border-radius: 8px;
+  padding: 32px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e5e9;
+}
+
+.amountEntryTitle {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 24px 0;
+  text-align: center;
+}
+
+.amountInputContainer {
+  margin-bottom: 24px;
+}
+
+.amountLabel {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.currencyInputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.currencySymbol {
+  position: absolute;
+  left: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #6b7280;
+  z-index: 1;
+}
+
+.amountInput {
+  width: 100%;
+  padding: 16px 16px 16px 40px;
+  font-size: 18px;
+  font-weight: 500;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1f2937;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+.amountInput:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.amountInput.error {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.amountInput::placeholder {
+  color: #9ca3af;
+}
+
+.validationError {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #ef4444;
+  font-weight: 500;
+}
+
+.startPaymentButton {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-bottom: 16px;
+}
+
+.startPaymentButton:hover:not(:disabled) {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+}
+
+.startPaymentButton:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.amountRequirements {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+.amountRequirements p {
+  margin: 4px 0;
+}
+
+.backButtonContainer {
+  margin-bottom: 20px;
+}
+
+.backButton {
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #6c757d;
+  border-radius: 6px;
+  background-color: white;
+  color: #6c757d;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.backButton:hover {
+  background-color: #6c757d;
+  color: white;
+}
+
+/* Button base styles */
+.button {
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.button.primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.button.primary:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.button.secondary {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+}
+
+.button.secondary:hover {
+  opacity: 0.9;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .onlinePaymentWithCustomAmount {
+    padding: 16px;
+  }
+  
+  .amountEntryContainer {
+    padding: 24px 20px;
+  }
+  
+  .amountEntryTitle {
+    font-size: 20px;
+  }
+  
+  .amountInput {
+    font-size: 16px;
+    padding: 14px 14px 14px 36px;
+  }
+  
+  .currencySymbol {
+    left: 14px;
+    font-size: 16px;
+  }
+  
+  .startPaymentButton {
+    padding: 14px;
+    font-size: 15px;
+  }
+} 

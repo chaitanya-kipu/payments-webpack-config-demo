@@ -1,0 +1,30 @@
+{
+  "$schema": "node_modules/@openapitools/openapi-generator-cli/config.schema.json",
+  "spaces": 2,
+  "generator-cli": {
+    "version": "7.4.0",
+    "generators": {
+      "kipu-payments-api": {
+        "generatorName": "typescript-axios",
+        "output": "./src/api/generated",
+        "inputSpec": "http://localhost:5260/swagger/v1/swagger.json",
+        "additionalProperties": {
+          "apiPackage": "api",
+          "modelPackage": "models",
+          "supportsES6": true,
+          "npmName": "@kipu-payments/api-client",
+          "npmVersion": "1.0.0",
+          "withInterfaces": true,
+          "useSingleRequestParameter": true
+        },
+        "reservedWordsMappings": {},
+        "importMappings": {},
+        "typeMappings": {},
+        "nameMapping": {},
+        "parameterNameMapping": {},
+        "modelNameMapping": {},
+        "enumNameMapping": {}
+      }
+    }
+  }
+} 

@@ -1,0 +1,129 @@
+.commonForm {
+  max-width: 400px;
+  margin: 0 auto;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.customContent {
+  margin-bottom: 1rem;
+}
+
+.formField {
+  margin-bottom: 1rem;
+}
+
+.formLabel {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.formInput,
+.formSelect {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.displayText {
+  width: 100%;
+  padding: 0.5rem;
+  /* Use theme variables to ensure ≥ 4.5:1 contrast */
+  background-color: #f8f9fa;
+  color:  #212529;
+  border: 1px solid #e9ecef;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  min-height: calc(1.5em + 1rem + 2px); /* Match input height */
+}
+.checkboxGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.checkboxItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkboxItem input[type="checkbox"] {
+  width: auto;
+}
+
+.checkboxItem label {
+  margin: 0;
+  cursor: pointer;
+}
+
+.formButtons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  justify-content: center;
+}
+
+.formButton {
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  min-width: 120px;
+  max-width: 150px;
+  flex: 0 0 auto;
+}
+
+.formButtonSubmit {
+  background-color: #007bff;
+  color: white;
+}
+
+.formButtonCancel {
+  background-color: #6c757d;
+  color: white;
+}
+
+.formButton:hover {
+  opacity: 0.9;
+}
+
+.formButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.formError {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.fieldError {
+  color: #dc3545;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.buttonContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.buttonSpinner {
+  /* LoadingIcon variant="light" handles the white color */
+} 
